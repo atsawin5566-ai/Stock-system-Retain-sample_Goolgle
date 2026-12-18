@@ -139,7 +139,18 @@ body{
     margin-bottom:10px;
 
 }
+.login-logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
 
+.login-logo img {
+    width: 250px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+}
+    
     
 /* =========================
 SIDEBAR
@@ -699,25 +710,32 @@ STATUS
 
 <div id="loginPage">
 
+    <!-- Solstice Logo -->
+    <div class="login-logo">
+        <img
+            src="solstice-logo.png"
+            alt="Solstice Advanced Materials">
+    </div>
+
     <div class="login-box">
 
         <h2>🔐 Login</h2>
 
         <input
-        id="loginUser"
-        type="text"
-        placeholder="Username">
+            id="loginUser"
+            type="text"
+            placeholder="Username">
 
         <input
-        id="loginPassword"
-        type="password"
-        placeholder="Password">
+            id="loginPassword"
+            type="password"
+            placeholder="Password">
 
         <button
-        class="btn btn-primary"
-        onclick="login()">
+            class="btn btn-primary"
+            onclick="login()">
 
-        Login
+            Login
 
         </button>
 
